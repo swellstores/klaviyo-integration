@@ -1,14 +1,12 @@
 {
   "$schema": "https://json.swell.store/setting.json",
   "label": "Klaviyo",
-  "description": "Send customer events to Klaviyo for email and SMS marketing automation",
   "actions": [
     {
       "id": "test_connection",
       "label": "Test connection",
       "function": "test-connection",
-      "loading_label": "Testing…",
-      "hint": "Checks the private API key and the email list"
+      "loading_label": "Testing…"
     }
   ],
   "fields": [
@@ -16,21 +14,21 @@
       "id": "public_api_key",
       "label": "Public API Key (Site ID)",
       "type": "short_text",
-      "description": "Found in Klaviyo → Account → API Keys",
+      "description": "Klaviyo → Account → API Keys",
       "required": true
     },
     {
       "id": "private_api_key",
       "label": "Private API Key",
       "type": "secret",
-      "description": "Found in Klaviyo → Account → API Keys",
+      "description": "Klaviyo → Account → API Keys",
       "required": true
     },
     {
       "id": "list_id",
       "label": "Email List ID",
       "type": "short_text",
-      "description": "Klaviyo list ID for subscribing customers who opt in to email marketing",
+      "description": "Customers who opt in to email marketing join this list",
       "required": true
     },
     {
@@ -38,21 +36,21 @@
       "label": "Enable SMS Marketing",
       "type": "boolean",
       "ui": "toggle",
-      "description": "Subscribe customers to SMS marketing when they opt in during checkout",
+      "description": "When customers opt in at checkout",
       "default": false
     },
     {
       "id": "sms_list_id",
       "label": "SMS List ID",
       "type": "short_text",
-      "description": "Optional: separate Klaviyo list for SMS subscribers. Leave empty to use the Email List ID."
+      "description": "Leave empty to use the email list"
     },
     {
       "id": "event_checkout_started",
       "label": "Track Checkout Started",
       "type": "boolean",
       "ui": "toggle",
-      "description": "Send 'Checkout Started' event when a customer begins checkout",
+      "description": "When a cart is created",
       "default": true
     },
     {
@@ -60,7 +58,6 @@
       "label": "Track Abandoned Checkout",
       "type": "boolean",
       "ui": "toggle",
-      "description": "Send 'Abandoned Checkout' event when a cart is abandoned",
       "default": false
     },
     {
@@ -68,7 +65,6 @@
       "label": "Track Order Submitted",
       "type": "boolean",
       "ui": "toggle",
-      "description": "Send 'Order Submitted' event when a customer places an order",
       "default": true
     },
     {
@@ -76,7 +72,7 @@
       "label": "Track Order Fulfilled",
       "type": "boolean",
       "ui": "toggle",
-      "description": "Send 'Order Fulfilled' event when an order is marked as delivered",
+      "description": "When the order is delivered",
       "default": false
     },
     {
@@ -84,7 +80,6 @@
       "label": "Track Order Canceled",
       "type": "boolean",
       "ui": "toggle",
-      "description": "Send 'Order Canceled' event when an order is canceled",
       "default": false
     }
   ]
