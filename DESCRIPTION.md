@@ -8,6 +8,4 @@ Connect your Klaviyo account with its API keys, choose the list for customers wh
 - **Email and SMS opt-ins.** Customers who accept email or SMS marketing are subscribed in Klaviyo and added to the list you choose. SMS subscriptions are optional and need a valid phone number.
 - **Counted once.** Each metric is recorded once per cart or order, so a repeated delivery doesn't create a duplicate event.
 
-**Replaces the built-in integration.** The app sends the same metric names and properties as Swell's built-in Klaviyo integration, so flows built on them keep working when you switch. If the built-in integration is on when you install the app, Swell offers to turn it off so events aren't sent twice.
-
 Setup takes a few minutes. In Klaviyo, open Settings → API keys, copy your public API key (Site ID) and create a private API key with full access to Lists, Profiles and Subscriptions. Paste both keys and your list ID in the app settings and save. Then place a test order and look for Order Submitted on the customer's Klaviyo profile.

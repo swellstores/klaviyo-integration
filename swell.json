@@ -31,10 +31,10 @@
 			"image_src": "assets/images/3-opt-ins.png"
 		},
 		{
-			"id": "switch-from-built-in",
-			"title": "Switch from the built-in integration",
-			"description": "Install the app and turn off the built-in integration in one step. Metrics keep the same names and properties.",
-			"image_src": "assets/images/4-switch-from-built-in.png"
+			"id": "order-details",
+			"title": "Every item, ready for your emails",
+			"description": "Each event carries the total, currency and every item's name, SKU, image, price, discount, tax and quantity.",
+			"image_src": "assets/images/4-order-details.png"
 		}
 	]
 }
